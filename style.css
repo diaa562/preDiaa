@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+    background-color: white;
+}
+#carouselExampleIndicators{
+display: none;
+
+}
+#btn{
+    border-radius: 20px;
+    padding: 15px;
+    margin-top: 10px;
+    background-color: green;
+    color: white;
+}
